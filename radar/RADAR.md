@@ -1,6 +1,6 @@
-# SHORTS RADAR — 2026-12-06 14:26 UTC
+# SHORTS RADAR — 2026-12-07 17:02 UTC
 
-Каналов в слежке: 24. Роликов снято: 1102. Прошлый прогон за 24 ч назад.
+Каналов в слежке: 23. Роликов снято: 1054. Прошлый прогон за 27 ч назад.
 
 ## 1. Что греется прямо сейчас
 
@@ -8,18 +8,18 @@
 
 | | Ролик | Канал | Прирост | Всего |
 |---|---|---|---|---|
-| 1 | [Сколько вложить в ОФЗ, чтобы больше не работать?](https://youtube.com/shorts/HtKvEsTGMBQ) | Дмитрий Кокорев: инвес | +100 тыс. | 2,1 млн |
-| 2 | [The Deadliest Thing in Your Kitchen](https://youtube.com/shorts/2cK8l5Yg5w8) | Kurzgesagt – In a Nuts | +100 тыс. | 5,4 млн |
-| 3 | [Как стать Мориарти при помощи MOZG,a](https://youtube.com/shorts/dEM0KK8dzNQ) | М О Р И А Р Т И | +19 тыс. | 22 тыс. |
-| 4 | [Что случилось с артистами? / DJ MEG](https://youtube.com/shorts/XkB7k2MEjds) | Лука Ебков | +16 тыс. | 436 тыс. |
-| 5 | [Нейронка Мориарти MOZG AI](https://youtube.com/shorts/JM5SKP7Nkc0) | М О Р И А Р Т И | +14 тыс. | 16 тыс. |
-| 6 | [Офицер разведки о Горбачёве / Андрей Безруков](https://youtube.com/shorts/U_hFzZZPuiU) | Лука Ебков | +12 тыс. | 1,0 млн |
-| 7 | [MOZG AI](https://youtube.com/shorts/pAfLC9dcQlY) | М О Р И А Р Т И | +8 тыс. | 12 тыс. |
-| 8 | [Фейковый Мориарти зарабатывает больше тебя.](https://youtube.com/shorts/eGf5VcvrqZs) | М О Р И А Р Т И | +8 тыс. | 11 тыс. |
-| 9 | [Something in Your Kitchen Could Save Millions of Lives!](https://youtube.com/shorts/3X0UcSRQOY4) | Kurzgesagt – In a Nuts | +7 тыс. | 291 тыс. |
-| 10 | [О распаде группы «25/17» / Антон Завьялов (Ант)](https://youtube.com/shorts/pn8XBNR_e60) | Лука Ебков | +6 тыс. | 45 тыс. |
-| 11 | [What Happens If We Spin the Earth Twice as Fast?](https://youtube.com/shorts/hCkyIuXEGGk) | Kurzgesagt – In a Nuts | +5 тыс. | 350 тыс. |
-| 12 | [Cool Down Your Room... With a FRIDGE?](https://youtube.com/shorts/NKeZ_HRk_O8) | Kurzgesagt – In a Nuts | +5 тыс. | 468 тыс. |
+| 1 | [What If We Cool Down the Sun?](https://youtube.com/shorts/35No369rmq0) | Kurzgesagt – In a Nuts | +100 тыс. | 1,1 млн |
+| 2 | [Why Being Poor Is Expensive](https://youtube.com/shorts/VYhUa3WC4nU) | Kurzgesagt – In a Nuts | +100 тыс. | 3,9 млн |
+| 3 | [Why Does Cocaine Feel So Good?](https://youtube.com/shorts/KTu2V65Iiho) | Kurzgesagt – In a Nuts | +100 тыс. | 4,4 млн |
+| 4 | [There Is a Secret World Beneath Your Feet!](https://youtube.com/shorts/Lz9FwIaCNIE) | Kurzgesagt – In a Nuts | +42 тыс. | 206 тыс. |
+| 5 | [Куда хлынут деньги с вкладов?](https://youtube.com/shorts/djBsN6G6lx0) | Деньги не спят | +13 тыс. | 17 тыс. |
+| 6 | [Нейронка Мориарти MOZG AI](https://youtube.com/shorts/JM5SKP7Nkc0) | М О Р И А Р Т И | +8 тыс. | 24 тыс. |
+| 7 | [Шанс на жизнь почти равен нулю.](https://youtube.com/shorts/Zh8cOOBwunc) | М О Р И А Р Т И | +8 тыс. | 37 тыс. |
+| 8 | [Something in Your Kitchen Could Save Millions of Lives!](https://youtube.com/shorts/3X0UcSRQOY4) | Kurzgesagt – In a Nuts | +6 тыс. | 297 тыс. |
+| 9 | [НОВЫЙ ШТРАФ ЗА ДОКУМЕНТЫ! Ваш ответ на требование подорожал](https://youtube.com/shorts/rsErLOUdsuM) | О налогах с Екатериной | +5 тыс. | 80 тыс. |
+| 10 | [What Happens If We Spin the Earth Twice as Fast?](https://youtube.com/shorts/hCkyIuXEGGk) | Kurzgesagt – In a Nuts | +5 тыс. | 355 тыс. |
+| 11 | [Фейковый Мориарти зарабатывает больше тебя.](https://youtube.com/shorts/eGf5VcvrqZs) | М О Р И А Р Т И | +5 тыс. | 16 тыс. |
+| 12 | [Cool Down Your Room... With a FRIDGE?](https://youtube.com/shorts/NKeZ_HRk_O8) | Kurzgesagt – In a Nuts | +4 тыс. | 472 тыс. |
 
 ## 2. Скорость с момента выхода
 
@@ -27,18 +27,18 @@
 
 | | Ролик | Канал | Скорость | Всего |
 |---|---|---|---|---|
-| 1 | [There Is a Secret World Beneath Your Feet!](https://youtube.com/shorts/Lz9FwIaCNIE) | Kurzgesagt – In a Nuts | 168 тыс./сут · 1 дн. | 164 тыс. |
-| 2 | [What Happens If We Spin the Earth Twice as Fast?](https://youtube.com/shorts/hCkyIuXEGGk) | Kurzgesagt – In a Nuts | 29 тыс./сут · 12 дн. | 350 тыс. |
-| 3 | [Something in Your Kitchen Could Save Millions of Lives!](https://youtube.com/shorts/3X0UcSRQOY4) | Kurzgesagt – In a Nuts | 29 тыс./сут · 10 дн. | 291 тыс. |
-| 4 | [How Many People Can You Feed with a Dollar?](https://youtube.com/shorts/39Hc0MZtE4w) | Kurzgesagt – In a Nuts | 27 тыс./сут · 17 дн. | 452 тыс. |
-| 5 | [How Does Ketamine Work?](https://youtube.com/shorts/KBfIo9sZbC4) | Kurzgesagt – In a Nuts | 26 тыс./сут · 38 дн. | 1,0 млн |
-| 6 | [What Is Food Fortification?](https://youtube.com/shorts/Y1vEGsnNYek) | Kurzgesagt – In a Nuts | 24 тыс./сут · 24 дн. | 565 тыс. |
-| 7 | [What If We Cool Down the Sun?](https://youtube.com/shorts/35No369rmq0) | Kurzgesagt – In a Nuts | 23 тыс./сут · 43 дн. | 1,0 млн |
-| 8 | [Cool Down Your Room... With a FRIDGE?](https://youtube.com/shorts/NKeZ_HRk_O8) | Kurzgesagt – In a Nuts | 21 тыс./сут · 22 дн. | 468 тыс. |
-| 9 | [Как стать Мориарти при помощи MOZG,a](https://youtube.com/shorts/dEM0KK8dzNQ) | М О Р И А Р Т И | 18 тыс./сут · 1 дн. | 22 тыс. |
-| 10 | [Куда хлынут деньги с вкладов?](https://youtube.com/shorts/djBsN6G6lx0) | Деньги не спят | 16 тыс./сут · 0 дн. | 4 тыс. |
-| 11 | [Мы живем в Голодных играх?](https://youtube.com/shorts/5xEgcZbH9qs) | Правое полушарие Интро | 16 тыс./сут · 5 дн. | 83 тыс. |
-| 12 | [О распаде группы «25/17» / Антон Завьялов (Ант)](https://youtube.com/shorts/pn8XBNR_e60) | Лука Ебков | 16 тыс./сут · 3 дн. | 45 тыс. |
+| 1 | [Could You Have Two Hearts?](https://youtube.com/shorts/_ak28Nr7JAU) | Kurzgesagt – In a Nuts | 172 тыс./сут · 0 дн. | 43 тыс. |
+| 2 | [There Is a Secret World Beneath Your Feet!](https://youtube.com/shorts/Lz9FwIaCNIE) | Kurzgesagt – In a Nuts | 99 тыс./сут · 2 дн. | 206 тыс. |
+| 3 | [Нарколог знакомится с нарк0бароном](https://youtube.com/shorts/Q1NsqbXCm_U) | М О Р И А Р Т И | 58 тыс./сут · 0 дн. | 18 тыс. |
+| 4 | [Отцовский совет от Мориарти.](https://youtube.com/shorts/LUXHGHg30ik) | М О Р И А Р Т И | 41 тыс./сут · 0 дн. | 13 тыс. |
+| 5 | [Отцовский совет от Мориарти.](https://youtube.com/shorts/cLQ3Kx3CRio) | М О Р И А Р Т И | 34 тыс./сут · 0 дн. | 11 тыс. |
+| 6 | [What Happens If We Spin the Earth Twice as Fast?](https://youtube.com/shorts/hCkyIuXEGGk) | Kurzgesagt – In a Nuts | 27 тыс./сут · 13 дн. | 355 тыс. |
+| 7 | [Something in Your Kitchen Could Save Millions of Lives!](https://youtube.com/shorts/3X0UcSRQOY4) | Kurzgesagt – In a Nuts | 27 тыс./сут · 11 дн. | 297 тыс. |
+| 8 | [How Does Ketamine Work?](https://youtube.com/shorts/KBfIo9sZbC4) | Kurzgesagt – In a Nuts | 26 тыс./сут · 39 дн. | 1,0 млн |
+| 9 | [How Many People Can You Feed with a Dollar?](https://youtube.com/shorts/39Hc0MZtE4w) | Kurzgesagt – In a Nuts | 25 тыс./сут · 18 дн. | 455 тыс. |
+| 10 | [What If We Cool Down the Sun?](https://youtube.com/shorts/35No369rmq0) | Kurzgesagt – In a Nuts | 25 тыс./сут · 44 дн. | 1,1 млн |
+| 11 | [What Is Food Fortification?](https://youtube.com/shorts/Y1vEGsnNYek) | Kurzgesagt – In a Nuts | 23 тыс./сут · 25 дн. | 567 тыс. |
+| 12 | [Cool Down Your Room... With a FRIDGE?](https://youtube.com/shorts/NKeZ_HRk_O8) | Kurzgesagt – In a Nuts | 20 тыс./сут · 23 дн. | 472 тыс. |
 
 ## 3. Выбросы относительно своего канала
 
@@ -55,7 +55,7 @@
 | 7 | [Сколько вложить в ОФЗ, чтобы больше не работать?](https://youtube.com/shorts/HtKvEsTGMBQ) | Дмитрий Кокорев: инвес | ×57.5 | 2,1 млн |
 | 8 | [Юра Борисов снова стал мемом](https://youtube.com/shorts/RuC0iNUOdrE) | Правое полушарие Интро | ×43.9 | 1,8 млн |
 | 9 | [How This Vandal Made $200 Million by Spray Painting An Office Building](https://youtube.com/shorts/jJ0i4JxY-tE) | How Money Works | ×42.7 | 5,4 млн |
-| 10 | [НОВАЯ СХЕМА налоговой! Как вас могут развести на штрафы?](https://youtube.com/shorts/4XMidhF1qQU) | О налогах с Екатериной | ×40.5 | 377 тыс. |
+| 10 | [НОВАЯ СХЕМА налоговой! Как вас могут развести на штрафы?](https://youtube.com/shorts/4XMidhF1qQU) | О налогах с Екатериной | ×40.3 | 377 тыс. |
 | 11 | [Сколько стоит отключение Интернета в России?](https://youtube.com/shorts/KyGjTNqnIv8) | Екатерина Кузнецова -  | ×36.9 | 14 тыс. |
 | 12 | [Банк стучит на тебя в ФНС](https://youtube.com/shorts/0IdNV97R6wI) | Екатерина Кузнецова -  | ×36.9 | 14 тыс. |
 
@@ -63,26 +63,26 @@
 
 | Ролик | Канал | Возраст | Просмотры | Скорость |
 |---|---|---|---|---|
-| [Алексей Сафронов. Встреча с подписчиками в Воронеже 12 декабря](https://youtube.com/shorts/ENvLv7dtYps) | Простые числа | 0.2 дн. | 87 | 348/сут |
-| [Куда хлынут деньги с вкладов?](https://youtube.com/shorts/djBsN6G6lx0) | Деньги не спят | 0.2 дн. | 4 тыс. | 16 тыс./сут |
-| [О цензуре в России / Антон Завьялов (Ант)](https://youtube.com/shorts/UHQhDul2f_o) | Лука Ебков | 0.9 дн. | 7 тыс. | 8 тыс./сут |
-| [Люди не несут деньги на вклады: почему?](https://youtube.com/shorts/E5-VPN4nSLk) | Деньги не спят | 0.9 дн. | 5 тыс. | 5 тыс./сут |
-| [Что делать, если банк заблокировал ваши деньги по 115-ФЗ?](https://youtube.com/shorts/ekGIg4jScyc) | О налогах с Екатериной | 1.0 дн. | 3 тыс. | 3 тыс./сут |
-| [There Is a Secret World Beneath Your Feet!](https://youtube.com/shorts/Lz9FwIaCNIE) | Kurzgesagt – In a Nuts | 1.0 дн. | 164 тыс. | 168 тыс./сут |
-| [Без этой формы легко ошибиться в налоговой декларации за 2026 год.](https://youtube.com/shorts/D3rZe_a8DWQ) | Налоги в США Taxes USA | 1.0 дн. | 2 тыс. | 2 тыс./сут |
-| [Цены 2027](https://youtube.com/shorts/Cue2T6fneFU) | ЮК «Туров и партнеры»  | 1.1 дн. | 269 | 239/сут |
-| [Что будет с бизнесом в 2027 году?](https://youtube.com/shorts/DFMwbq_HP6c) | ЮК «Туров и партнеры»  | 1.2 дн. | 706 | 606/сут |
-| [MOZG AI](https://youtube.com/shorts/pAfLC9dcQlY) | М О Р И А Р Т И | 1.2 дн. | 12 тыс. | 10 тыс./сут |
-| [Нейронка Мориарти MOZG AI](https://youtube.com/shorts/JM5SKP7Nkc0) | М О Р И А Р Т И | 1.2 дн. | 16 тыс. | 13 тыс./сут |
-| [Как стать Мориарти при помощи MOZG,a](https://youtube.com/shorts/dEM0KK8dzNQ) | М О Р И А Р Т И | 1.2 дн. | 22 тыс. | 18 тыс./сут |
-| [Фейковый Мориарти зарабатывает больше тебя.](https://youtube.com/shorts/eGf5VcvrqZs) | М О Р И А Р Т И | 1.2 дн. | 11 тыс. | 9 тыс./сут |
-| [Цены в 2027](https://youtube.com/shorts/cq4jWz_ZglQ) | ЮК «Туров и партнеры»  | 1.2 дн. | 127 | 103/сут |
-| [Что будет в 2027 году?](https://youtube.com/shorts/pZmCmCF7wtM) | ЮК «Туров и партнеры»  | 1.8 дн. | 916 | 500/сут |
-| [Налоги в 2027 году вырастут?](https://youtube.com/shorts/0XQsa-qQ2d4) | ЮК «Туров и партнеры»  | 1.9 дн. | 1 тыс. | 640/сут |
-| [О знакомстве с Бледным / Антон Завьялов (Ант)](https://youtube.com/shorts/dW7s2yRZzcg) | Лука Ебков | 1.9 дн. | 10 тыс. | 5 тыс./сут |
-| [Что будет с ценами в 2027 году?](https://youtube.com/shorts/uxF5Ec1Tjtg) | ЮК «Туров и партнеры»  | 1.9 дн. | 752 | 387/сут |
-| [Zillow предлагает финансирование с помощью в оплате первоначального вз](https://youtube.com/shorts/p6G_Yqe4K9M) | Налоги в США Taxes USA | 2.0 дн. | 2 тыс. | 955/сут |
-| [Что подорожает в 2027 году?](https://youtube.com/shorts/uXn0VPHFicE) | ЮК «Туров и партнеры»  | 2.0 дн. | 2 тыс. | 903/сут |
+| [«Минус 1000 пунктов — это начало конца»: рынок США лишь коснулся перво](https://youtube.com/shorts/yDL50ir-kw4) | Эра Перемен — аналитич | 0.2 дн. | 2 тыс. | 7 тыс./сут |
+| [«Казна пуста у России и Европы: что дальше с вашими деньгами» — НДС, п](https://youtube.com/shorts/W_x0V63QBVs) | Эра Перемен — аналитич | 0.2 дн. | 2 тыс. | 9 тыс./сут |
+| [Три неудобных вопроса ЦБ / Алексей Заботкин](https://youtube.com/shorts/u1dpRYaXzRk) | Деньги не спят | 0.2 дн. | 997 | 4 тыс./сут |
+| [Что делать, если налоговая НЕЗАКОННО заблокировала счет?](https://youtube.com/shorts/KJO1B5KO4fQ) | О налогах с Екатериной | 0.2 дн. | 915 | 4 тыс./сут |
+| [Слышите мой голос? Я простудилась, а медицинской страховки у меня уже ](https://youtube.com/shorts/hG7ILbMjPxI) | Налоги в США Taxes USA | 0.2 дн. | 677 | 3 тыс./сут |
+| [Could You Have Two Hearts?](https://youtube.com/shorts/_ak28Nr7JAU) | Kurzgesagt – In a Nuts | 0.2 дн. | 43 тыс. | 172 тыс./сут |
+| [Нарколог знакомится с нарк0бароном](https://youtube.com/shorts/Q1NsqbXCm_U) | М О Р И А Р Т И | 0.3 дн. | 18 тыс. | 58 тыс./сут |
+| [Секретное интервью](https://youtube.com/shorts/uOBGkNYPfnE) | М О Р И А Р Т И | 0.3 дн. | 6 тыс. | 20 тыс./сут |
+| [«Биткоин всё: альтсезон в 2027» — сначала 30–35 тысяч, потом большой р](https://youtube.com/shorts/PB3mgt3aiTs) | Эра Перемен — аналитич | 0.3 дн. | 4 тыс. | 14 тыс./сут |
+| [Отцовский совет от Мориарти.](https://youtube.com/shorts/cLQ3Kx3CRio) | М О Р И А Р Т И | 0.3 дн. | 11 тыс. | 34 тыс./сут |
+| [Отцовский совет от Мориарти.](https://youtube.com/shorts/LUXHGHg30ik) | М О Р И А Р Т И | 0.3 дн. | 13 тыс. | 41 тыс./сут |
+| [ВОТ ПОЧЕМУ вы до сих пор не купили квартиру](https://youtube.com/shorts/uTQFZuclg0o) | Татьяна Волкова  | 0.3 дн. | 1 тыс. | 3 тыс./сут |
+| [Что будет с экономикой России?](https://youtube.com/shorts/QILDdIi5R6I) | Деньги не спят | 1.0 дн. | 11 тыс. | 11 тыс./сут |
+| [Используете ИИ для подготовки налоговой декларации или только планируе](https://youtube.com/shorts/fcqoBbZ1PCk) | Налоги в США Taxes USA | 1.1 дн. | 1 тыс. | 1 тыс./сут |
+| [Алексей Сафронов. Встреча с подписчиками в Воронеже 12 декабря](https://youtube.com/shorts/ENvLv7dtYps) | Простые числа | 1.1 дн. | 4 тыс. | 3 тыс./сут |
+| [Куда хлынут деньги с вкладов?](https://youtube.com/shorts/djBsN6G6lx0) | Деньги не спят | 1.3 дн. | 17 тыс. | 13 тыс./сут |
+| [Люди не несут деньги на вклады: почему?](https://youtube.com/shorts/E5-VPN4nSLk) | Деньги не спят | 2.0 дн. | 6 тыс. | 3 тыс./сут |
+| [Что делать, если банк заблокировал ваши деньги по 115-ФЗ?](https://youtube.com/shorts/ekGIg4jScyc) | О налогах с Екатериной | 2.1 дн. | 3 тыс. | 2 тыс./сут |
+| [There Is a Secret World Beneath Your Feet!](https://youtube.com/shorts/Lz9FwIaCNIE) | Kurzgesagt – In a Nuts | 2.1 дн. | 206 тыс. | 99 тыс./сут |
+| [Без этой формы легко ошибиться в налоговой декларации за 2026 год.](https://youtube.com/shorts/D3rZe_a8DWQ) | Налоги в США Taxes USA | 2.1 дн. | 3 тыс. | 2 тыс./сут |
 
 ## 5. Каналы
 
@@ -92,11 +92,10 @@
 | Простая экономика | 48 | 350 тыс. | 1,7 млн |
 | Garys Economics | 48 | 322 тыс. | 4,1 млн |
 | Простые числа | 48 | 132 тыс. | 1,4 млн |
-| Эра Перемен — аналитическое аг | 48 | 20 тыс. | 150 тыс. |
+| Эра Перемен — аналитическое аг | 48 | 17 тыс. | 150 тыс. |
 | Популярные инвестиции | 48 | 32 тыс. | 853 тыс. |
 | Сложный Процент | 30 | 30 тыс. | 3,4 млн |
-| Деньги не спят | 48 | 14 тыс. | 160 тыс. |
-| Лука Ебков | 48 | 37 тыс. | 1,0 млн |
+| Деньги не спят | 48 | 15 тыс. | 161 тыс. |
 | О налогах с Екатериной Арсенть | 48 | 9 тыс. | 377 тыс. |
 | Екатерина Кузнецова - юрист дл | 48 | 379 | 77 тыс. |
 | ЮК «Туров и партнеры» | Налоги | 48 | 876 | 8 тыс. |
@@ -106,13 +105,15 @@
 | Финансовая грамотность. Светла | 48 | 772 | 23 тыс. |
 | Налоги в США Taxes USA | 48 | 3 тыс. | 39 тыс. |
 | How Money Works | 48 | 126 тыс. | 5,4 млн |
-| Economics Explained | 48 | 44 тыс. | 465 тыс. |
+| Economics Explained | 48 | 44 тыс. | 466 тыс. |
 | The Infographics Show | 48 | 280 тыс. | 3,0 млн |
 | Lessons in Meme Culture | 16 | 135 тыс. | 2,8 млн |
 | Kurzgesagt – In a Nutshell | 48 | 1,3 млн | 5,4 млн |
 | Правое полушарие Интроверта | 48 | 41 тыс. | 1,8 млн |
-| М О Р И А Р Т И | 48 | 14 тыс. | 54 тыс. |
+| М О Р И А Р Т И | 48 | 15 тыс. | 56 тыс. |
 
 ---
 
 _Данные сняты со страниц YouTube. Метрика «прирост» появляется со второго прогона._
+
+**Не открылись:** @luka_ebkov (ytInitialData не найдена — YouTube поменял разметку)
