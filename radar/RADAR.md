@@ -1,6 +1,6 @@
-# SHORTS RADAR — 2026-12-31 13:08 UTC
+# SHORTS RADAR — 2027-01-01 13:41 UTC
 
-Каналов в слежке: 23. Роликов снято: 1054. Прошлый прогон за 24 ч назад.
+Каналов в слежке: 24. Роликов снято: 1102. Прошлый прогон за 25 ч назад.
 
 ## 1. Что греется прямо сейчас
 
@@ -24,26 +24,26 @@ _Данных пока нет._
 
 | Ролик | Канал | Возраст | Просмотры | Скорость |
 |---|---|---|---|---|
-| [Как списать КРЕДИТЫ? Законно](https://youtube.com/shorts/HWYXo472Kqg) | Татьяна Волкова  | 0.2 дн. | — | — |
-| [Обращение к 2027](https://youtube.com/shorts/zHHJI_GpkEI) | Эра Перемен — аналитич | 0.3 дн. | — | — |
-| [Семейный бизнес: как налоговая находит дробление?](https://youtube.com/shorts/mN9PRK4IpNY) | О налогах с Екатериной | 0.3 дн. | — | — |
-| [Что происходит с ресторанным бизнесом / Евгений Яковлевич](https://youtube.com/shorts/CDnMimUSZag) | Лука Ебков | 0.8 дн. | — | — |
-| [Сначала особняк, а потом бизнес-план?](https://youtube.com/shorts/LP789PGh6lc) | Туров и партнеры | 0.9 дн. | — | — |
-| [Акции или ОФЗ: что покупать в 2027?](https://youtube.com/shorts/CwLwh9OJua8) | Деньги не спят | 0.9 дн. | — | — |
-| [Решится ли Трамп повторить на Кубе то, что сделал в Венесуэле?](https://youtube.com/shorts/GZYCfu4lAAs) | Налоги в США Taxes USA | 0.9 дн. | — | — |
-| [Куда делись 100 рублей из купона?](https://youtube.com/shorts/U1ZQU6sXpRU) | Nikolay Mrochkovskiy | 0.9 дн. | — | — |
-| [Чего не скажет хороший эксперт?](https://youtube.com/shorts/lwCfEI1MTkw) | Туров и партнеры | 0.9 дн. | — | — |
-| [У Claude появился прямо сумасшедший плагин, о котором нужно знать кажд](https://youtube.com/shorts/hnRjzzs7mps) | Налоги в США Taxes USA | 0.9 дн. | — | — |
-| [А вы бы пополнили Trump Account ребёнка, которого никогда не видели? 🎁](https://youtube.com/shorts/FqszCP_CPwI) | Налоги в США Taxes USA | 1.0 дн. | — | — |
-| [Как аналитику запустить свой проект с нуля?](https://youtube.com/shorts/Lyw2ei8yL3g) | Эра Перемен — аналитич | 1.3 дн. | — | — |
-| [КАК полностью СПИСАТЬ ИПОТЕКУ?](https://youtube.com/shorts/8GnCUGbmZOM) | Татьяна Волкова  | 1.8 дн. | — | — |
-| [Про бывших алкоголиков / Психиатр-нарколог Василий Шуров](https://youtube.com/shorts/zIfVTCO0OTk) | Лука Ебков | 1.8 дн. | — | — |
-| [Почему Трамп нацелился на Кубу? И есть ли у него личный интерес? 👀](https://youtube.com/shorts/5fKTUuWUEBI) | Налоги в США Taxes USA | 1.9 дн. | — | — |
-| [На Рождество я подарила детям акции вместо денег. Почему? Потому что х](https://youtube.com/shorts/h-09FzXdPU0) | Налоги в США Taxes USA | 1.9 дн. | — | — |
-| [До $8,280, если один из родителей остаётся дома с ребёнком? 👀](https://youtube.com/shorts/mVpG638nDLI) | Налоги в США Taxes USA | 1.9 дн. | — | — |
-| [Почему мозг против накоплений? И как это исправить?](https://youtube.com/shorts/mBJPaTrkPUU) | Финансовая грамотность | 2.0 дн. | — | — |
-| [ФИНАНСИСТ: даже с ДОЛГАМИ МОЖНО ОТКЛАДЫВАТЬ](https://youtube.com/shorts/9-IxN6wzVcU) | Татьяна Волкова  | 2.1 дн. | — | — |
-| [Что стало с актерами Гарри Поттера](https://youtube.com/shorts/qt7632E79lI) | Правое полушарие Интро | 2.1 дн. | — | — |
+| [МАХ поставят ВСЕМ](https://youtube.com/shorts/AqWNS7vnzV4) | Екатерина Кузнецова -  | 0.2 дн. | — | — |
+| [Ещё один стул за новогодним столом](https://youtube.com/shorts/H-vZguJUvhc) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
+| [Отдача на удачу](https://youtube.com/shorts/EMbVhW7-CQY) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
+| [Сосед по самолёту и первый Ironman](https://youtube.com/shorts/gTbZyij3azQ) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
+| [Впервые в жизни](https://youtube.com/shorts/Dh5daEP1oTg) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
+| [На рыбалку в среду](https://youtube.com/shorts/lVJt0fKfaoo) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
+| [Свобода сказать «нет»](https://youtube.com/shorts/G5OCPEyMYVk) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
+| [Пассивный доход 1 января](https://youtube.com/shorts/pfvF24qXyZI) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
+| [Главный вопрос — где санки?](https://youtube.com/shorts/ipDK4MTtOk0) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
+| [Итоги года в телефоне](https://youtube.com/shorts/B-VJZt2jiO0) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
+| [Три тысячи за звонок в час ночи](https://youtube.com/shorts/iN_hzWlXJQY) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
+| [Я всё записываю. Почти всё](https://youtube.com/shorts/-zunEGFbLuk) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
+| [Пробежка 1 января и инспектор ГАИ](https://youtube.com/shorts/N9gPEgiiAOc) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
+| [НЕ ДОПУСТИТЕ ЭТОГО В 2027](https://youtube.com/shorts/wwzWDvc49cU) | Татьяна Волкова  | 0.2 дн. | — | — |
+| [Почему все недооценивают Невилла...](https://youtube.com/shorts/livrS0Zl6fw) | Правое полушарие Интро | 0.2 дн. | — | — |
+| [Наш 2026-й был просто безумным. С Новым годом!](https://youtube.com/shorts/i08FrTDxKF8) | Эра Перемен — аналитич | 0.3 дн. | — | — |
+| [AGI в 2027 году — придётся ли нам всем учиться заново?](https://youtube.com/shorts/WPYLyf0-FAA) | Эра Перемен — аналитич | 0.3 дн. | — | — |
+| [Прежде чем поднять бокал, не забудьте сфотографировать показания одоме](https://youtube.com/shorts/CJhu_s4QuIA) | Налоги в США Taxes USA | 0.8 дн. | — | — |
+| [Какие обороты у рынка готовой еды? / Евгений Яковлевич](https://youtube.com/shorts/j_dR1QzpooQ) | Лука Ебков | 0.9 дн. | — | — |
+| [В этом году мы решили встретить Новый год под столом. И у нас была ува](https://youtube.com/shorts/LmPypCoV7dw) | Налоги в США Taxes USA | 1.0 дн. | — | — |
 
 ## 5. Каналы
 
@@ -66,6 +66,7 @@ _Данных пока нет._
 | Татьяна Волкова  | 48 | 0 | 0 |
 | Финансовая грамотность. Светла | 48 | 0 | 0 |
 | Налоги в США Taxes USA | 48 | 0 | 0 |
+| How Money Works | 48 | 0 | 0 |
 | Economics Explained | 48 | 0 | 0 |
 | The Infographics Show | 48 | 0 | 0 |
 | Lessons in Meme Culture | 16 | 0 | 0 |
@@ -76,5 +77,3 @@ _Данных пока нет._
 ---
 
 _Данные сняты со страниц YouTube. Метрика «прирост» появляется со второго прогона._
-
-**Не открылись:** @HowMoneyWorks (ytInitialData не найдена — YouTube поменял разметку)
