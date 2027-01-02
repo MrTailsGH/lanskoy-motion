@@ -1,6 +1,6 @@
-# SHORTS RADAR — 2027-01-01 13:41 UTC
+# SHORTS RADAR — 2027-01-02 12:15 UTC
 
-Каналов в слежке: 24. Роликов снято: 1102. Прошлый прогон за 25 ч назад.
+Каналов в слежке: 23. Роликов снято: 1054. Прошлый прогон за 23 ч назад.
 
 ## 1. Что греется прямо сейчас
 
@@ -24,26 +24,26 @@ _Данных пока нет._
 
 | Ролик | Канал | Возраст | Просмотры | Скорость |
 |---|---|---|---|---|
-| [МАХ поставят ВСЕМ](https://youtube.com/shorts/AqWNS7vnzV4) | Екатерина Кузнецова -  | 0.2 дн. | — | — |
-| [Ещё один стул за новогодним столом](https://youtube.com/shorts/H-vZguJUvhc) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
-| [Отдача на удачу](https://youtube.com/shorts/EMbVhW7-CQY) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
-| [Сосед по самолёту и первый Ironman](https://youtube.com/shorts/gTbZyij3azQ) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
-| [Впервые в жизни](https://youtube.com/shorts/Dh5daEP1oTg) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
-| [На рыбалку в среду](https://youtube.com/shorts/lVJt0fKfaoo) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
-| [Свобода сказать «нет»](https://youtube.com/shorts/G5OCPEyMYVk) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
-| [Пассивный доход 1 января](https://youtube.com/shorts/pfvF24qXyZI) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
-| [Главный вопрос — где санки?](https://youtube.com/shorts/ipDK4MTtOk0) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
-| [Итоги года в телефоне](https://youtube.com/shorts/B-VJZt2jiO0) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
-| [Три тысячи за звонок в час ночи](https://youtube.com/shorts/iN_hzWlXJQY) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
-| [Я всё записываю. Почти всё](https://youtube.com/shorts/-zunEGFbLuk) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
-| [Пробежка 1 января и инспектор ГАИ](https://youtube.com/shorts/N9gPEgiiAOc) | Nikolay Mrochkovskiy | 0.2 дн. | — | — |
-| [НЕ ДОПУСТИТЕ ЭТОГО В 2027](https://youtube.com/shorts/wwzWDvc49cU) | Татьяна Волкова  | 0.2 дн. | — | — |
-| [Почему все недооценивают Невилла...](https://youtube.com/shorts/livrS0Zl6fw) | Правое полушарие Интро | 0.2 дн. | — | — |
-| [Наш 2026-й был просто безумным. С Новым годом!](https://youtube.com/shorts/i08FrTDxKF8) | Эра Перемен — аналитич | 0.3 дн. | — | — |
-| [AGI в 2027 году — придётся ли нам всем учиться заново?](https://youtube.com/shorts/WPYLyf0-FAA) | Эра Перемен — аналитич | 0.3 дн. | — | — |
-| [Прежде чем поднять бокал, не забудьте сфотографировать показания одоме](https://youtube.com/shorts/CJhu_s4QuIA) | Налоги в США Taxes USA | 0.8 дн. | — | — |
-| [Какие обороты у рынка готовой еды? / Евгений Яковлевич](https://youtube.com/shorts/j_dR1QzpooQ) | Лука Ебков | 0.9 дн. | — | — |
-| [В этом году мы решили встретить Новый год под столом. И у нас была ува](https://youtube.com/shorts/LmPypCoV7dw) | Налоги в США Taxes USA | 1.0 дн. | — | — |
+| [Перемирие в 2027-м — что будет с рублём и акциями?](https://youtube.com/shorts/mYFugXVJu5w) | Эра Перемен — аналитич | 0.2 дн. | — | — |
+| [Почему клиент попросил деньги назад?](https://youtube.com/shorts/6H1lhh3jw4Y) | Туров и партнеры | 0.2 дн. | — | — |
+| [Вот ТАК БАНКИ ОБМАНЫВАЮТ ВАС](https://youtube.com/shorts/K2lhQeCNV7s) | Татьяна Волкова  | 0.2 дн. | — | — |
+| [Эдипов комплекс?](https://youtube.com/shorts/F7ShsgHkDoo) | Правое полушарие Интро | 0.2 дн. | — | — |
+| [Насколько успешно импортозамещение в России / Евгений Яковлевич](https://youtube.com/shorts/JqTh1SSZfvI) | Лука Ебков | 0.8 дн. | — | — |
+| [5 фраз, которые пригодятся, когда вы звоните в больницу или клинику по](https://youtube.com/shorts/WhWxM7s96CU) | Налоги в США Taxes USA | 0.9 дн. | — | — |
+| [МАХ поставят ВСЕМ](https://youtube.com/shorts/AqWNS7vnzV4) | Екатерина Кузнецова -  | 1.0 дн. | — | — |
+| [Ещё один стул за новогодним столом](https://youtube.com/shorts/H-vZguJUvhc) | Nikolay Mrochkovskiy | 1.0 дн. | — | — |
+| [НЕ ДОПУСТИТЕ ЭТОГО В 2027](https://youtube.com/shorts/wwzWDvc49cU) | Татьяна Волкова  | 1.0 дн. | — | — |
+| [Отдача на удачу](https://youtube.com/shorts/EMbVhW7-CQY) | Nikolay Mrochkovskiy | 1.0 дн. | — | — |
+| [Сосед по самолёту и первый Ironman](https://youtube.com/shorts/gTbZyij3azQ) | Nikolay Mrochkovskiy | 1.0 дн. | — | — |
+| [Впервые в жизни](https://youtube.com/shorts/Dh5daEP1oTg) | Nikolay Mrochkovskiy | 1.0 дн. | — | — |
+| [На рыбалку в среду](https://youtube.com/shorts/lVJt0fKfaoo) | Nikolay Mrochkovskiy | 1.0 дн. | — | — |
+| [Свобода сказать «нет»](https://youtube.com/shorts/G5OCPEyMYVk) | Nikolay Mrochkovskiy | 1.0 дн. | — | — |
+| [Пассивный доход 1 января](https://youtube.com/shorts/pfvF24qXyZI) | Nikolay Mrochkovskiy | 1.0 дн. | — | — |
+| [Главный вопрос — где санки?](https://youtube.com/shorts/ipDK4MTtOk0) | Nikolay Mrochkovskiy | 1.0 дн. | — | — |
+| [Итоги года в телефоне](https://youtube.com/shorts/B-VJZt2jiO0) | Nikolay Mrochkovskiy | 1.0 дн. | — | — |
+| [Три тысячи за звонок в час ночи](https://youtube.com/shorts/iN_hzWlXJQY) | Nikolay Mrochkovskiy | 1.0 дн. | — | — |
+| [Я всё записываю. Почти всё](https://youtube.com/shorts/-zunEGFbLuk) | Nikolay Mrochkovskiy | 1.0 дн. | — | — |
+| [Пробежка 1 января и инспектор ГАИ](https://youtube.com/shorts/N9gPEgiiAOc) | Nikolay Mrochkovskiy | 1.0 дн. | — | — |
 
 ## 5. Каналы
 
@@ -52,7 +52,6 @@ _Данных пока нет._
 | Дмитрий Кокорев: инвестиции с  | 48 | 0 | 0 |
 | Простая экономика | 48 | 0 | 0 |
 | Garys Economics | 48 | 0 | 0 |
-| Простые числа | 48 | 0 | 0 |
 | Эра Перемен — аналитическое аг | 48 | 0 | 0 |
 | Популярные инвестиции | 48 | 0 | 0 |
 | Сложный Процент | 30 | 0 | 0 |
@@ -77,3 +76,5 @@ _Данных пока нет._
 ---
 
 _Данные сняты со страниц YouTube. Метрика «прирост» появляется со второго прогона._
+
+**Не открылись:** @PrimeNumbers2019 (ytInitialData не найдена — YouTube поменял разметку)
